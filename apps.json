@@ -41,13 +41,22 @@
       "subtitle": "LAN scanner, no paywall",
       "localizedDescription": "Free local network scanner. Finds every device on your Wi-Fi, shows IP addresses, advertised names, likely device types and open ports, with a deeper port scan per device. No accounts, no ads, no paywall. Note: iOS does not let any app see MAC addresses.",
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/netsweep-icon.png",
-      "version": "1.0",
-      "versionDate": "2026-12-30T14:34:00Z",
-      "versionDescription": "First release: subnet sweep with live-host detection, Bonjour and SSDP discovery, device type guessing, per-host port scan.",
+      "version": "1.1",
+      "versionDate": "2026-12-30T22:22:00Z",
+      "versionDescription": "Discovery fix: the sweep now probes all ports up front instead of four, waits longer, and runs a second slow pass hunting sleepy devices (screen-off phones, standby TVs). Your own phone and the gateway are labelled correctly from the start of the scan.",
       "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
-      "size": 316569,
-      "buildVersion": "1",
+      "size": 322819,
+      "buildVersion": "2",
       "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "2",
+          "date": "2026-12-30T22:22:00Z",
+          "localizedDescription": "Discovery fix: the sweep now probes all ports up front instead of four, waits longer, and runs a second slow pass hunting sleepy devices (screen-off phones, standby TVs). Your own phone and the gateway are labelled correctly from the start of the scan.",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
+          "size": 322819,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0",
           "buildVersion": "1",
