@@ -1,1 +1,69 @@
-{"apps":[{"buildVersion":"6","bundleIdentifier":"ai.muse.feralchat","developerName":"Delph","downloadURL":"https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa","iconURL":"https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon.png","localizedDescription":"Native iOS chat client for the DoAnything API. Streaming chat with markdown, model picker, Serper web search, memory that learns, thinking modes, sidebar chat list, saved conversations with backup, themes, and file attachments. Bring your own DoAnything API key.","name":"Feral Chat","size":414396,"subtitle":"Chat with the feral model","version":"1.5","versionDate":"2026-12-30T05:52:00Z","versionDescription":"Auto web search: the model decides per message whether to look something up (Off/Auto/Always in Settings or the globe chip). Plus a real Searching the web status.","versions":[{"buildVersion":"6","date":"2026-12-30T05:52:00Z","downloadURL":"https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa","localizedDescription":"Auto web search: the model decides per message whether to look something up (Off/Auto/Always in Settings or the globe chip). Plus a real Searching the web status.","minOSVersion":"17.0","size":414396,"version":"1.5"},{"buildVersion":"5","date":"2026-12-30T05:34:00Z","downloadURL":"https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa","localizedDescription":"The full-screen Chats page is gone. Chats now live in a proper slide-over sidebar: hamburger button top-left, New Chat and search up top, clean rows with sane timestamps, Settings pinned at the bottom. Swipe rows to rename or delete.","minOSVersion":"17.0","size":406416,"version":"1.4"}]}],"description":"Unsigned Feral Chat IPAs built by Codemagic. Add this source in Feather, then install and update Feral Chat from here.","iconURL":"https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon.png","identifier":"ai.muse.feralchat.source","name":"Feral Chat Source","news":[],"subtitle":"Feral Chat builds, straight from Delph"}
+{
+  "apps": [
+    {
+      "buildVersion": "6",
+      "bundleIdentifier": "ai.muse.feralchat",
+      "developerName": "Delph",
+      "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+      "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon.png",
+      "localizedDescription": "Native iOS chat client for the DoAnything API. Streaming chat with markdown, model picker, Serper web search, memory that learns, thinking modes, sidebar chat list, saved conversations with backup, themes, and file attachments. Bring your own DoAnything API key.",
+      "name": "Feral Chat",
+      "size": 414396,
+      "subtitle": "Chat with the feral model",
+      "version": "1.5",
+      "versionDate": "2026-12-30T05:52:00Z",
+      "versionDescription": "Auto web search: the model decides per message whether to look something up (Off/Auto/Always in Settings or the globe chip). Plus a real Searching the web status.",
+      "versions": [
+        {
+          "buildVersion": "6",
+          "date": "2026-12-30T05:52:00Z",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "Auto web search: the model decides per message whether to look something up (Off/Auto/Always in Settings or the globe chip). Plus a real Searching the web status.",
+          "minOSVersion": "17.0",
+          "size": 414396,
+          "version": "1.5"
+        },
+        {
+          "buildVersion": "5",
+          "date": "2026-12-30T05:34:00Z",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "The full-screen Chats page is gone. Chats now live in a proper slide-over sidebar: hamburger button top-left, New Chat and search up top, clean rows with sane timestamps, Settings pinned at the bottom. Swipe rows to rename or delete.",
+          "minOSVersion": "17.0",
+          "size": 406416,
+          "version": "1.4"
+        }
+      ]
+    },
+    {
+      "name": "NetSweep",
+      "bundleIdentifier": "ai.muse.netsweep",
+      "developerName": "Delph",
+      "subtitle": "LAN scanner, no paywall",
+      "localizedDescription": "Free local network scanner. Finds every device on your Wi-Fi, shows IP addresses, advertised names, likely device types and open ports, with a deeper port scan per device. No accounts, no ads, no paywall. Note: iOS does not let any app see MAC addresses.",
+      "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/netsweep-icon.png",
+      "version": "1.0",
+      "versionDate": "2026-12-30T14:34:00Z",
+      "versionDescription": "First release: subnet sweep with live-host detection, Bonjour and SSDP discovery, device type guessing, per-host port scan.",
+      "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
+      "size": 316569,
+      "buildVersion": "1",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-30T14:34:00Z",
+          "localizedDescription": "First release: subnet sweep with live-host detection, Bonjour and SSDP discovery, device type guessing, per-host port scan.",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
+          "size": 316569,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "description": "Unsigned IPAs built by Delph via Codemagic. Add this source in Feather, then install and update apps from here.",
+  "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon.png",
+  "identifier": "ai.muse.feralchat.source",
+  "name": "Delph's App Source",
+  "news": [],
+  "subtitle": "Feral Chat builds, straight from Delph"
+}
