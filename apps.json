@@ -10,21 +10,21 @@
       "bundleIdentifier": "ai.muse.feralchat",
       "developerName": "Delph",
       "subtitle": "Chat with the feral model",
-      "localizedDescription": "Native iOS chat client for the DoAnything API. Streaming chat with markdown, model picker, Serper web search, memory that learns, thinking modes, personas removed, saved conversations with backup, themes, and file attachments. Bring your own DoAnything API key.",
+      "localizedDescription": "Native iOS chat client for the DoAnything API. Streaming chat with markdown, model picker, Serper web search, memory that learns, thinking modes, sidebar chat list, saved conversations with backup, themes, and file attachments. Bring your own DoAnything API key.",
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon.png",
-      "version": "1.3",
-      "versionDate": "2026-12-30T05:23:00Z",
-      "versionDescription": "Memory system that learns from chats (manage it in Settings), thinking modes Light/Default/Heavy replacing personas, proper markdown rendering, compact source chips, keyboard dismisses properly, and chat backup/recovery so updates can't eat your history.",
+      "version": "1.4",
+      "versionDate": "2026-12-30T05:34:00Z",
+      "versionDescription": "The full-screen Chats page is gone. Chats now live in a proper slide-over sidebar: hamburger button top-left, New Chat and search up top, clean rows with sane timestamps, Settings pinned at the bottom. Swipe rows to rename or delete.",
       "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-      "size": 356816,
+      "size": 406416,
       "versions": [
         {
-          "version": "1.3",
-          "buildVersion": "4",
-          "date": "2026-12-30T05:23:00Z",
-          "localizedDescription": "Memory system that learns from chats (manage it in Settings), thinking modes Light/Default/Heavy replacing personas, proper markdown rendering, compact source chips, keyboard dismisses properly, and chat backup/recovery so updates can't eat your history.",
+          "version": "1.4",
+          "buildVersion": "5",
+          "date": "2026-12-30T05:34:00Z",
+          "localizedDescription": "The full-screen Chats page is gone. Chats now live in a proper slide-over sidebar: hamburger button top-left, New Chat and search up top, clean rows with sane timestamps, Settings pinned at the bottom. Swipe rows to rename or delete.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "size": 356816,
+          "size": 406416,
           "minOSVersion": "17.0"
         }
       ]
