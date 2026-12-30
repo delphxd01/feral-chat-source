@@ -10,21 +10,21 @@
       "bundleIdentifier": "ai.muse.feralchat",
       "developerName": "Delph",
       "subtitle": "Chat with the feral model",
-      "localizedDescription": "Native iOS chat client for the DoAnything API. Streaming chat, model picker, Serper web search, personas, memory scratchpad, saved conversations, and themes. Bring your own DoAnything API key.",
+      "localizedDescription": "Native iOS chat client for the DoAnything API. Streaming chat, model picker, Serper web search, personas, memory scratchpad, saved conversations, themes, and file attachments. Bring your own DoAnything API key.",
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon.png",
-      "version": "1.1",
-      "versionDate": "2026-12-30T02:59:00Z",
-      "versionDescription": "Themes: 8 presets (Feral, Midnight, Ocean, Sunset, Grape, Forest, Mono, Rose) plus a System/Light/Dark appearance override, in Settings.",
+      "version": "1.2",
+      "versionDate": "2026-12-30T03:15:00Z",
+      "versionDescription": "File attachments: paperclip in the composer attaches text files, code, CSVs and PDFs (text extracted on-device) and sends their contents with your message.",
       "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-      "size": 245878,
+      "size": 269748,
       "versions": [
         {
-          "version": "1.1",
-          "buildVersion": "2",
-          "date": "2026-12-30T02:59:00Z",
-          "localizedDescription": "Themes: 8 presets plus a System/Light/Dark appearance override, in Settings.",
+          "version": "1.2",
+          "buildVersion": "3",
+          "date": "2026-12-30T03:15:00Z",
+          "localizedDescription": "File attachments: paperclip in the composer attaches text files, code, CSVs and PDFs (text extracted on-device) and sends their contents with your message.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "size": 245878,
+          "size": 269748,
           "minOSVersion": "17.0"
         }
       ]
