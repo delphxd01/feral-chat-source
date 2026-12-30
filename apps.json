@@ -12,11 +12,11 @@
       "subtitle": "Chat with the feral model",
       "localizedDescription": "Native iOS chat client for the DoAnything API. Streaming chat with markdown, model picker, Serper web search, memory that learns, thinking modes, sidebar chat list, saved conversations with backup, themes, and file attachments. Bring your own DoAnything API key.",
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon.png",
-      "version": "1.4",
+      "version": "1.5",
       "versionDate": "2026-12-30T05:34:00Z",
-      "versionDescription": "The full-screen Chats page is gone. Chats now live in a proper slide-over sidebar: hamburger button top-left, New Chat and search up top, clean rows with sane timestamps, Settings pinned at the bottom. Swipe rows to rename or delete.",
+      "versionDescription": "Auto web search: the model decides per message whether to look something up (Off/Auto/Always in Settings or the globe chip). Plus a real Searching the web status.",
       "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-      "size": 406416,
+      "size": 414396,
       "versions": [
         {
           "version": "1.4",
@@ -27,7 +27,8 @@
           "size": 406416,
           "minOSVersion": "17.0"
         }
-      ]
+      ],
+      "buildVersion": "6"
     }
   ],
   "news": []
