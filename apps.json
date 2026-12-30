@@ -1,0 +1,34 @@
+{
+  "name": "Feral Chat Source",
+  "identifier": "ai.muse.feralchat.source",
+  "subtitle": "Feral Chat builds, straight from Delph",
+  "description": "Unsigned Feral Chat IPAs built by Codemagic. Add this source in Feather, then install and update Feral Chat from here.",
+  "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon.png",
+  "apps": [
+    {
+      "name": "Feral Chat",
+      "bundleIdentifier": "ai.muse.feralchat",
+      "developerName": "Delph",
+      "subtitle": "Chat with the feral model",
+      "localizedDescription": "Native iOS chat client for the DoAnything API. Streaming chat, model picker, Serper web search, personas, memory scratchpad, saved conversations, and themes. Bring your own DoAnything API key.",
+      "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon.png",
+      "version": "1.1",
+      "versionDate": "2026-12-30T02:59:00Z",
+      "versionDescription": "Themes: 8 presets (Feral, Midnight, Ocean, Sunset, Grape, Forest, Mono, Rose) plus a System/Light/Dark appearance override, in Settings.",
+      "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+      "size": 245878,
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "2",
+          "date": "2026-12-30T02:59:00Z",
+          "localizedDescription": "Themes: 8 presets plus a System/Light/Dark appearance override, in Settings.",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "size": 245878,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
