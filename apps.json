@@ -67,6 +67,31 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "WSC Assets",
+      "bundleIdentifier": "ai.muse.wscassets",
+      "developerName": "Delph",
+      "subtitle": "Council asset register, as an app",
+      "localizedDescription": "WSC Assets on your home screen. A native shell around assets.it-wsc.com: full screen, no browser chrome, stays signed into your Microsoft account, and the built-in QR scanner gets proper camera access. Same live system and data as the website.",
+      "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/wsc-icon.png",
+      "version": "1.0",
+      "versionDate": "2026-12-30T23:45:00Z",
+      "versionDescription": "First release: full-screen app shell around WSC Assets, persistent Microsoft sign-in, camera access for QR scanning, pull to refresh.",
+      "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+      "size": 144981,
+      "buildVersion": "1",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-30T23:45:00Z",
+          "localizedDescription": "First release: full-screen app shell around WSC Assets, persistent Microsoft sign-in, camera access for QR scanning, pull to refresh.",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+          "size": 144981,
+          "minOSVersion": "17.0"
+        }
+      ]
     }
   ],
   "description": "Unsigned IPAs built by Delph via Codemagic. Add this source in Feather, then install and update apps from here.",
