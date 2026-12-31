@@ -1,19 +1,28 @@
 {
   "apps": [
     {
-      "buildVersion": "8",
+      "buildVersion": "9",
       "bundleIdentifier": "ai.muse.feralchat",
       "developerName": "Delph",
       "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-      "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-calc-18.png",
       "localizedDescription": "Native iOS chat client for the DoAnything API. Streaming chat with markdown, model picker, Serper web search, memory that learns, thinking modes, sidebar chat list, saved conversations with backup, themes, and file attachments. Bring your own DoAnything API key.",
-      "name": "Feral Chat",
-      "size": 4054576,
-      "subtitle": "Chat with the feral model",
-      "version": "1.7",
-      "versionDate": "2026-12-31T03:38:00Z",
-      "versionDescription": "Chats now get proper summary titles instead of the first message chopped off, and the whole app got a polish pass: grouped sidebar with previews, slim top bar with tap-to-switch model, floating composer, tidier empty state.",
+      "name": "Calculator",
+      "size": 857321,
+      "subtitle": "A simple calculator",
+      "version": "1.8",
+      "versionDate": "2026-12-31T04:07:00Z",
+      "versionDescription": "Improvements and fixes.",
       "versions": [
+        {
+          "version": "1.8",
+          "buildVersion": "9",
+          "date": "2026-12-31T04:07:00Z",
+          "localizedDescription": "Improvements and fixes.",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "size": 857321,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.7",
           "buildVersion": "8",
