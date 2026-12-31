@@ -10,10 +10,19 @@
       "name": "Calculator",
       "size": 1218834,
       "subtitle": "A simple calculator",
-      "version": "1.14",
+      "version": "1.15",
       "versionDate": "2026-12-31T22:30:13Z",
       "versionDescription": "Improvements and fixes.",
       "versions": [
+        {
+          "version": "1.15",
+          "buildVersion": "16",
+          "date": "2026-12-31T23:13:47Z",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "Swipe right on a chat to open the sidebar.",
+          "minOSVersion": "17.0",
+          "size": 1235391
+        },
         {
           "version": "1.14",
           "buildVersion": "15",
