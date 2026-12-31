@@ -75,13 +75,22 @@
       "subtitle": "Council asset register, as an app",
       "localizedDescription": "WSC Assets on your home screen. A native shell around assets.it-wsc.com: full screen, no browser chrome, stays signed into your Microsoft account, and the built-in QR scanner gets proper camera access. Same live system and data as the website.",
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/wsc-icon.png",
-      "version": "1.1",
-      "versionDate": "2026-12-30T23:55:00Z",
-      "versionDescription": "Scanner fix: the camera now stays inside the scan window instead of blowing up into the iOS full-screen video player.",
+      "version": "1.2",
+      "versionDate": "2026-12-31T01:36:00Z",
+      "versionDescription": "New app icon. The old one looked like it was drawn in MS Paint because it basically was.",
       "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
-      "size": 145093,
-      "buildVersion": "2",
+      "size": 720546,
+      "buildVersion": "3",
       "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "3",
+          "date": "2026-12-31T01:36:00Z",
+          "localizedDescription": "New app icon. The old one looked like it was drawn in MS Paint because it basically was.",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+          "size": 720546,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.1",
           "buildVersion": "2",
