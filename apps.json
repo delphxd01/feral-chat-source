@@ -1,19 +1,28 @@
 {
   "apps": [
     {
-      "buildVersion": "15",
+      "buildVersion": "18",
       "bundleIdentifier": "ai.muse.feralchat",
       "developerName": "Delph",
       "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-calc-18.png",
       "localizedDescription": "A simple calculator.",
       "name": "Calculator",
-      "size": 1218834,
+      "size": 1467456,
       "subtitle": "A simple calculator",
-      "version": "1.15",
-      "versionDate": "2026-12-31T22:30:13Z",
-      "versionDescription": "Improvements and fixes.",
+      "version": "1.17",
+      "versionDate": "2026-12-31T23:51:36Z",
+      "versionDescription": "Long-press any message for a menu: copy the whole message, select part of it, edit your own, or read a reply aloud and regenerate it.",
       "versions": [
+        {
+          "version": "1.17",
+          "buildVersion": "18",
+          "date": "2026-12-31T23:51:36Z",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "Long-press any message for a menu: copy the whole message, select part of it, edit your own, or read a reply aloud and regenerate it.",
+          "minOSVersion": "17.0",
+          "size": 1467456
+        },
         {
           "version": "1.16",
           "buildVersion": "17",
