@@ -6,7 +6,7 @@
       "developerName": "Delph",
       "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-calc-18.png",
-      "localizedDescription": "Native iOS chat client for the DoAnything API. Streaming chat with markdown, model picker, Serper web search, memory that learns, thinking modes, sidebar chat list, saved conversations with backup, themes, and file attachments. Bring your own DoAnything API key.",
+      "localizedDescription": "A simple calculator.",
       "name": "Calculator",
       "size": 857321,
       "subtitle": "A simple calculator",
