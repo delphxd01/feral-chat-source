@@ -1,72 +1,81 @@
 {
   "apps": [
     {
-      "buildVersion": "12",
+      "buildVersion": "13",
       "bundleIdentifier": "ai.muse.feralchat",
       "developerName": "Delph",
       "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-calc-18.png",
       "localizedDescription": "A simple calculator.",
       "name": "Calculator",
-      "size": 972118,
+      "size": 1083328,
       "subtitle": "A simple calculator",
-      "version": "1.11",
-      "versionDate": "2026-12-31T05:28:00Z",
+      "version": "1.12",
+      "versionDate": "2026-12-31T07:40:59Z",
       "versionDescription": "Improvements and fixes.",
       "versions": [
         {
-          "version": "1.11",
+          "buildVersion": "13",
+          "date": "2026-12-31T07:40:59Z",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "Improvements and fixes.",
+          "minOSVersion": "17.0",
+          "size": 1083328,
+          "version": "1.12"
+        },
+        {
           "buildVersion": "12",
           "date": "2026-12-31T05:28:00Z",
-          "localizedDescription": "Improvements and fixes.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "Improvements and fixes.",
+          "minOSVersion": "17.0",
           "size": 972118,
-          "minOSVersion": "17.0"
+          "version": "1.11"
         },
         {
-          "version": "1.10",
           "buildVersion": "11",
           "date": "2026-12-31T04:33:00Z",
-          "localizedDescription": "Improvements and fixes.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "Improvements and fixes.",
+          "minOSVersion": "17.0",
           "size": 971371,
-          "minOSVersion": "17.0"
+          "version": "1.10"
         },
         {
-          "version": "1.9",
           "buildVersion": "10",
           "date": "2026-12-31T04:24:00Z",
-          "localizedDescription": "Improvements and fixes.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "Improvements and fixes.",
+          "minOSVersion": "17.0",
           "size": 915807,
-          "minOSVersion": "17.0"
+          "version": "1.9"
         },
         {
-          "version": "1.8",
           "buildVersion": "9",
           "date": "2026-12-31T04:07:00Z",
-          "localizedDescription": "Improvements and fixes.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "Improvements and fixes.",
+          "minOSVersion": "17.0",
           "size": 857321,
-          "minOSVersion": "17.0"
+          "version": "1.8"
         },
         {
-          "version": "1.7",
           "buildVersion": "8",
           "date": "2026-12-31T03:38:00Z",
-          "localizedDescription": "Chats now get proper summary titles instead of the first message chopped off, and the whole app got a polish pass: grouped sidebar with previews, slim top bar with tap-to-switch model, floating composer, tidier empty state.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "Chats now get proper summary titles instead of the first message chopped off, and the whole app got a polish pass: grouped sidebar with previews, slim top bar with tap-to-switch model, floating composer, tidier empty state.",
+          "minOSVersion": "17.0",
           "size": 4054576,
-          "minOSVersion": "17.0"
+          "version": "1.7"
         },
         {
-          "version": "1.6",
           "buildVersion": "7",
           "date": "2026-12-31T01:38:00Z",
-          "localizedDescription": "New app icon: a feral cat in a torn speech bubble. The old icon was code-drawn and it showed.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "New app icon: a feral cat in a torn speech bubble. The old icon was code-drawn and it showed.",
+          "minOSVersion": "17.0",
           "size": 4004319,
-          "minOSVersion": "17.0"
+          "version": "1.6"
         },
         {
           "buildVersion": "6",
@@ -89,79 +98,79 @@
       ]
     },
     {
-      "name": "NetSweep",
+      "buildVersion": "2",
       "bundleIdentifier": "ai.muse.netsweep",
       "developerName": "Delph",
-      "subtitle": "LAN scanner, no paywall",
-      "localizedDescription": "Free local network scanner. Finds every device on your Wi-Fi, shows IP addresses, advertised names, likely device types and open ports, with a deeper port scan per device. No accounts, no ads, no paywall. Note: iOS does not let any app see MAC addresses.",
+      "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/netsweep-icon.png",
+      "localizedDescription": "Free local network scanner. Finds every device on your Wi-Fi, shows IP addresses, advertised names, likely device types and open ports, with a deeper port scan per device. No accounts, no ads, no paywall. Note: iOS does not let any app see MAC addresses.",
+      "name": "NetSweep",
+      "size": 322819,
+      "subtitle": "LAN scanner, no paywall",
       "version": "1.1",
       "versionDate": "2026-12-30T22:22:00Z",
       "versionDescription": "Discovery fix: the sweep now probes all ports up front instead of four, waits longer, and runs a second slow pass hunting sleepy devices (screen-off phones, standby TVs). Your own phone and the gateway are labelled correctly from the start of the scan.",
-      "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
-      "size": 322819,
-      "buildVersion": "2",
       "versions": [
         {
-          "version": "1.1",
           "buildVersion": "2",
           "date": "2026-12-30T22:22:00Z",
-          "localizedDescription": "Discovery fix: the sweep now probes all ports up front instead of four, waits longer, and runs a second slow pass hunting sleepy devices (screen-off phones, standby TVs). Your own phone and the gateway are labelled correctly from the start of the scan.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
+          "localizedDescription": "Discovery fix: the sweep now probes all ports up front instead of four, waits longer, and runs a second slow pass hunting sleepy devices (screen-off phones, standby TVs). Your own phone and the gateway are labelled correctly from the start of the scan.",
+          "minOSVersion": "17.0",
           "size": 322819,
-          "minOSVersion": "17.0"
+          "version": "1.1"
         },
         {
-          "version": "1.0",
           "buildVersion": "1",
           "date": "2026-12-30T14:34:00Z",
-          "localizedDescription": "First release: subnet sweep with live-host detection, Bonjour and SSDP discovery, device type guessing, per-host port scan.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
+          "localizedDescription": "First release: subnet sweep with live-host detection, Bonjour and SSDP discovery, device type guessing, per-host port scan.",
+          "minOSVersion": "17.0",
           "size": 316569,
-          "minOSVersion": "17.0"
+          "version": "1.0"
         }
       ]
     },
     {
-      "name": "WSC Assets",
+      "buildVersion": "3",
       "bundleIdentifier": "ai.muse.wscassets",
       "developerName": "Delph",
-      "subtitle": "Council asset register, as an app",
-      "localizedDescription": "WSC Assets on your home screen. A native shell around assets.it-wsc.com: full screen, no browser chrome, stays signed into your Microsoft account, and the built-in QR scanner gets proper camera access. Same live system and data as the website.",
+      "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/wsc-icon.png",
+      "localizedDescription": "WSC Assets on your home screen. A native shell around assets.it-wsc.com: full screen, no browser chrome, stays signed into your Microsoft account, and the built-in QR scanner gets proper camera access. Same live system and data as the website.",
+      "name": "WSC Assets",
+      "size": 720546,
+      "subtitle": "Council asset register, as an app",
       "version": "1.2",
       "versionDate": "2026-12-31T01:36:00Z",
       "versionDescription": "New app icon. The old one looked like it was drawn in MS Paint because it basically was.",
-      "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
-      "size": 720546,
-      "buildVersion": "3",
       "versions": [
         {
-          "version": "1.2",
           "buildVersion": "3",
           "date": "2026-12-31T01:36:00Z",
-          "localizedDescription": "New app icon. The old one looked like it was drawn in MS Paint because it basically was.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+          "localizedDescription": "New app icon. The old one looked like it was drawn in MS Paint because it basically was.",
+          "minOSVersion": "17.0",
           "size": 720546,
-          "minOSVersion": "17.0"
+          "version": "1.2"
         },
         {
-          "version": "1.1",
           "buildVersion": "2",
           "date": "2026-12-30T23:55:00Z",
-          "localizedDescription": "Scanner fix: the camera now stays inside the scan window instead of blowing up into the iOS full-screen video player.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+          "localizedDescription": "Scanner fix: the camera now stays inside the scan window instead of blowing up into the iOS full-screen video player.",
+          "minOSVersion": "17.0",
           "size": 145093,
-          "minOSVersion": "17.0"
+          "version": "1.1"
         },
         {
-          "version": "1.0",
           "buildVersion": "1",
           "date": "2026-12-30T23:45:00Z",
-          "localizedDescription": "First release: full-screen app shell around WSC Assets, persistent Microsoft sign-in, camera access for QR scanning, pull to refresh.",
           "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+          "localizedDescription": "First release: full-screen app shell around WSC Assets, persistent Microsoft sign-in, camera access for QR scanning, pull to refresh.",
+          "minOSVersion": "17.0",
           "size": 144981,
-          "minOSVersion": "17.0"
+          "version": "1.0"
         }
       ]
     }
