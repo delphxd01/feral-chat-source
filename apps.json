@@ -8,12 +8,20 @@
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-calc-18.png",
       "localizedDescription": "Context and cost meter, spending warning, fork from any message, a 48k send window with a visible cut-off marker, tap-to-compact with undo, and replies that survive the app closing mid-stream.",
       "name": "Calculator",
-      "size": 2066243,
+      "size": 2067583,
       "subtitle": "A simple calculator",
-      "version": "1.28",
-      "versionDate": "2027-01-01T20:39:00+10:00",
-      "versionDescription": "Stability fix: the freeze when unlocking or tapping Continue last chat. A scroll correction could re-trigger itself endlessly while a chat was opening and lock the app up; corrections now happen a frame later, one at a time, and give up after a few tries. 174 behaviour transcripts pass.",
+      "version": "1.29",
+      "versionDate": "2027-01-01T21:41:00+10:00",
+      "versionDescription": "No more DuckDuckGo. The model was searching by curling DuckDuckGo inside the shell, bypassing the app's search. Shell rules now ban scraping any search engine: web searches go through the built-in search tool, which is Google. Search also stays available after running commands, so there's no gap to freelance in. 178 behaviour transcripts pass.",
       "versions": [
+        {
+          "version": "1.29",
+          "buildVersion": "30",
+          "releaseDate": "2027-01-01T21:41:00+10:00",
+          "size": 2067583,
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
+          "localizedDescription": "No more DuckDuckGo. The model was searching by curling DuckDuckGo inside the shell, bypassing the app's search. Shell rules now ban scraping any search engine: web searches go through the built-in search tool, which is Google. Search also stays available after running commands, so there's no gap to freelance in. 178 behaviour transcripts pass."
+        },
         {
           "version": "1.28",
           "buildVersion": "29",
