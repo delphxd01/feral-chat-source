@@ -1,330 +1,338 @@
 {
-  "apps": [
-    {
-      "buildVersion": "21",
-      "bundleIdentifier": "ai.muse.feralchat",
-      "developerName": "Delph",
-      "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
-      "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-calc-18.png",
-      "localizedDescription": "Context and cost meter, spending warning, fork from any message, a 48k send window with a visible cut-off marker, tap-to-compact with undo, and replies that survive the app closing mid-stream.",
-      "name": "Calculator",
-      "size": 2067583,
-      "subtitle": "A simple calculator",
-      "version": "1.29",
-      "versionDate": "2027-01-01T21:41:00+10:00",
-      "versionDescription": "No more DuckDuckGo. The model was searching by curling DuckDuckGo inside the shell, bypassing the app's search. Shell rules now ban scraping any search engine: web searches go through the built-in search tool, which is Google. Search also stays available after running commands, so there's no gap to freelance in. 178 behaviour transcripts pass.",
-      "versions": [
+    "apps": [
         {
-          "version": "1.29",
-          "buildVersion": "30",
-          "releaseDate": "2027-01-01T21:41:00+10:00",
-          "size": 2067583,
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
-          "localizedDescription": "No more DuckDuckGo. The model was searching by curling DuckDuckGo inside the shell, bypassing the app's search. Shell rules now ban scraping any search engine: web searches go through the built-in search tool, which is Google. Search also stays available after running commands, so there's no gap to freelance in. 178 behaviour transcripts pass."
+            "buildVersion": "31",
+            "bundleIdentifier": "ai.muse.feralchat",
+            "developerName": "Delph",
+            "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Offleash.ipa",
+            "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-offleash-130.png",
+            "localizedDescription": "Offleash. The calculator disguise is gone: no lock screen, no code, the app opens straight into your chats, and it has a proper name and icon now. Chat encryption is untouched. 181 behaviour transcripts pass.",
+            "name": "Offleash",
+            "size": 2612387,
+            "subtitle": "Your AI, off the leash",
+            "version": "1.30",
+            "versionDate": "2027-01-02T09:38:00+10:00",
+            "versionDescription": "Offleash. The calculator disguise is gone: no lock screen, no code, the app opens straight into your chats, and it has a proper name and icon now. Chat encryption is untouched. 181 behaviour transcripts pass.",
+            "versions": [
+                {
+                    "version": "1.30",
+                    "buildVersion": "31",
+                    "releaseDate": "2027-01-02T09:38:00+10:00",
+                    "size": 2612387,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Offleash.ipa",
+                    "localizedDescription": "Offleash. The calculator disguise is gone: no lock screen, no code, the app opens straight into your chats, and it has a proper name and icon now. Chat encryption is untouched. 181 behaviour transcripts pass."
+                },
+                {
+                    "version": "1.29",
+                    "buildVersion": "30",
+                    "releaseDate": "2027-01-01T21:41:00+10:00",
+                    "size": 2067583,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
+                    "localizedDescription": "No more DuckDuckGo. The model was searching by curling DuckDuckGo inside the shell, bypassing the app's search. Shell rules now ban scraping any search engine: web searches go through the built-in search tool, which is Google. Search also stays available after running commands, so there's no gap to freelance in. 178 behaviour transcripts pass."
+                },
+                {
+                    "version": "1.28",
+                    "buildVersion": "29",
+                    "releaseDate": "2027-01-01T20:39:00+10:00",
+                    "size": 2066243,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
+                    "localizedDescription": "Stability fix: the freeze when unlocking or tapping Continue last chat. A scroll correction could re-trigger itself endlessly while a chat was opening and lock the app up; corrections now happen a frame later, one at a time, and give up after a few tries. 174 behaviour transcripts pass."
+                },
+                {
+                    "version": "1.27",
+                    "buildVersion": "28",
+                    "releaseDate": "2027-01-01T19:56:00+10:00",
+                    "size": 2061989,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
+                    "localizedDescription": "The shell is invisible now. In auto-run, commands run behind the scenes and you just get the answer: no command cards, no output blocks cluttering the chat. The model summarises results in its own words. Manual approval mode still shows the cards if you ever turn it on. 170 behaviour transcripts pass."
+                },
+                {
+                    "version": "1.26",
+                    "buildVersion": "27",
+                    "releaseDate": "2027-01-01T19:40:00+10:00",
+                    "size": 2058926,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
+                    "localizedDescription": "The 8-command limit is gone. Shell commands in one message now run until the model stops asking, something errors, or you tap Stop. 167 behaviour transcripts pass."
+                },
+                {
+                    "version": "1.25",
+                    "buildVersion": "26",
+                    "releaseDate": "2027-01-01T19:25:00+10:00",
+                    "size": 2060380,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
+                    "localizedDescription": "The whole native migration in one release. Research and the shell now use native tool calling too. Shell commands run straight away instead of waiting for a Run tap (there's an opt-in Approve commands manually switch in Settings if you want the cards back), and every command still shows exactly what ran and what came back. Stopping during research now stops everything, no answer request goes out after Stop. 168 behaviour transcripts pass."
+                },
+                {
+                    "version": "1.24",
+                    "buildVersion": "25",
+                    "date": "2027-01-01T18:46:00+10:00",
+                    "size": 1923729,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
+                    "localizedDescription": "Two things: (1) Reply to a message: long-press any message and tap Reply; the quote rides with your message and the model sees what you're replying to, including when it decides to search. (2) Native tool calling for web search, behind a new Settings switch (off by default): the model calls search directly instead of the text protocol, with automatic fallback if the gateway misbehaves. Research and the sandbox are unchanged. 103 automated behaviour tests green."
+                },
+                {
+                    "version": "1.23",
+                    "buildVersion": "24",
+                    "date": "2027-01-01T06:46:09+00:00",
+                    "size": 1923729,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
+                    "localizedDescription": "Two things: (1) Reply to a message: long-press any message and tap Reply; the quote rides with your message and the model sees what you're replying to, including when it decides to search. (2) Native tool calling for web search, behind a new Settings switch (off by default): the model calls search directly instead of the text protocol, with automatic fallback if the gateway misbehaves. Research and the sandbox are unchanged. 103 automated behaviour tests green."
+                },
+                {
+                    "version": "1.22",
+                    "buildVersion": "23",
+                    "date": "2027-01-01T05:57:20+00:00",
+                    "size": 1869828,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
+                    "localizedDescription": "Under-the-hood release: the reply engine was rebuilt into separate parts so native tool calling can plug in next. No visible changes: chats, tools, research and the sandbox should behave exactly as in 1.21. Backed by 57 automated behaviour tests run against both the old and new engine."
+                },
+                {
+                    "version": "1.21",
+                    "buildVersion": "22",
+                    "date": "2027-01-01T05:08:02Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Sidebar closes with a swipe from anywhere, empty chats are never saved or listed anymore, and photos are capped at 2048px so saves are faster.",
+                    "minOSVersion": "17.0",
+                    "size": 1860983
+                },
+                {
+                    "version": "1.20",
+                    "buildVersion": "21",
+                    "date": "2027-01-01T04:36:49Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Context and cost meter, spending warning, fork from any message, a 48k send window with a visible cut-off marker, tap-to-compact with undo, and replies that survive the app closing mid-stream.",
+                    "minOSVersion": "17.0",
+                    "size": 1850559
+                },
+                {
+                    "version": "1.19",
+                    "buildVersion": "20",
+                    "date": "2027-01-01T04:05:10Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Stabilisation: older versions can no longer overwrite chats written by newer ones, exports are encrypted by default, the calculator code locks out after 5 wrong tries, Settings shows signing expiry and a diagnostics log, and sending a message anchors the scroll.",
+                    "minOSVersion": "17.0",
+                    "size": 1745691
+                },
+                {
+                    "version": "1.18",
+                    "buildVersion": "19",
+                    "date": "2026-12-31T23:56:17Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Optional encryption for saved chats with a recovery code, Face ID after the calculator code, and a Research search mode that asks before opening pages.",
+                    "minOSVersion": "17.0",
+                    "size": 1628181
+                },
+                {
+                    "version": "1.17",
+                    "buildVersion": "18",
+                    "date": "2026-12-31T23:51:36Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Long-press any message for a menu: copy the whole message, select part of it, edit your own, or read a reply aloud and regenerate it.",
+                    "minOSVersion": "17.0",
+                    "size": 1467456
+                },
+                {
+                    "version": "1.16",
+                    "buildVersion": "17",
+                    "date": "2026-12-31T23:24:29Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Edit and resend messages, drafts that survive locking, tables and nested lists, sandbox file transfers, voice typing and read-aloud, in-chat search and pinned chats.",
+                    "minOSVersion": "17.0",
+                    "size": 1450367
+                },
+                {
+                    "version": "1.15",
+                    "buildVersion": "16",
+                    "date": "2026-12-31T23:13:47Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Swipe right on a chat to open the sidebar.",
+                    "minOSVersion": "17.0",
+                    "size": 1235391
+                },
+                {
+                    "version": "1.14",
+                    "buildVersion": "15",
+                    "date": "2026-12-31T22:30:13Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Improvements and fixes.",
+                    "minOSVersion": "17.0",
+                    "size": 1218834
+                },
+                {
+                    "version": "1.13",
+                    "buildVersion": "14",
+                    "date": "2026-12-31T21:32:02Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Improvements and fixes.",
+                    "minOSVersion": "17.0",
+                    "size": 1131517
+                },
+                {
+                    "buildVersion": "13",
+                    "date": "2026-12-31T07:40:59Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Improvements and fixes.",
+                    "minOSVersion": "17.0",
+                    "size": 1083328,
+                    "version": "1.12"
+                },
+                {
+                    "buildVersion": "12",
+                    "date": "2026-12-31T05:28:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Improvements and fixes.",
+                    "minOSVersion": "17.0",
+                    "size": 972118,
+                    "version": "1.11"
+                },
+                {
+                    "buildVersion": "11",
+                    "date": "2026-12-31T04:33:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Improvements and fixes.",
+                    "minOSVersion": "17.0",
+                    "size": 971371,
+                    "version": "1.10"
+                },
+                {
+                    "buildVersion": "10",
+                    "date": "2026-12-31T04:24:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Improvements and fixes.",
+                    "minOSVersion": "17.0",
+                    "size": 915807,
+                    "version": "1.9"
+                },
+                {
+                    "buildVersion": "9",
+                    "date": "2026-12-31T04:07:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Improvements and fixes.",
+                    "minOSVersion": "17.0",
+                    "size": 857321,
+                    "version": "1.8"
+                },
+                {
+                    "buildVersion": "8",
+                    "date": "2026-12-31T03:38:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Chats now get proper summary titles instead of the first message chopped off, and the whole app got a polish pass: grouped sidebar with previews, slim top bar with tap-to-switch model, floating composer, tidier empty state.",
+                    "minOSVersion": "17.0",
+                    "size": 4054576,
+                    "version": "1.7"
+                },
+                {
+                    "buildVersion": "7",
+                    "date": "2026-12-31T01:38:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "New app icon: a feral cat in a torn speech bubble. The old icon was code-drawn and it showed.",
+                    "minOSVersion": "17.0",
+                    "size": 4004319,
+                    "version": "1.6"
+                },
+                {
+                    "buildVersion": "6",
+                    "date": "2026-12-30T05:52:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "Auto web search: the model decides per message whether to look something up (Off/Auto/Always in Settings or the globe chip). Plus a real Searching the web status.",
+                    "minOSVersion": "17.0",
+                    "size": 414396,
+                    "version": "1.5"
+                },
+                {
+                    "buildVersion": "5",
+                    "date": "2026-12-30T05:34:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+                    "localizedDescription": "The full-screen Chats page is gone. Chats now live in a proper slide-over sidebar: hamburger button top-left, New Chat and search up top, clean rows with sane timestamps, Settings pinned at the bottom. Swipe rows to rename or delete.",
+                    "minOSVersion": "17.0",
+                    "size": 406416,
+                    "version": "1.4"
+                }
+            ],
+            "date": "2027-01-01T06:46:09+00:00"
         },
         {
-          "version": "1.28",
-          "buildVersion": "29",
-          "releaseDate": "2027-01-01T20:39:00+10:00",
-          "size": 2066243,
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
-          "localizedDescription": "Stability fix: the freeze when unlocking or tapping Continue last chat. A scroll correction could re-trigger itself endlessly while a chat was opening and lock the app up; corrections now happen a frame later, one at a time, and give up after a few tries. 174 behaviour transcripts pass."
+            "buildVersion": "2",
+            "bundleIdentifier": "ai.muse.netsweep",
+            "developerName": "Delph",
+            "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
+            "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/netsweep-icon.png",
+            "localizedDescription": "Free local network scanner. Finds every device on your Wi-Fi, shows IP addresses, advertised names, likely device types and open ports, with a deeper port scan per device. No accounts, no ads, no paywall. Note: iOS does not let any app see MAC addresses.",
+            "name": "NetSweep",
+            "size": 322819,
+            "subtitle": "LAN scanner, no paywall",
+            "version": "1.1",
+            "versionDate": "2026-12-30T22:22:00Z",
+            "versionDescription": "Discovery fix: the sweep now probes all ports up front instead of four, waits longer, and runs a second slow pass hunting sleepy devices (screen-off phones, standby TVs). Your own phone and the gateway are labelled correctly from the start of the scan.",
+            "versions": [
+                {
+                    "buildVersion": "2",
+                    "date": "2026-12-30T22:22:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
+                    "localizedDescription": "Discovery fix: the sweep now probes all ports up front instead of four, waits longer, and runs a second slow pass hunting sleepy devices (screen-off phones, standby TVs). Your own phone and the gateway are labelled correctly from the start of the scan.",
+                    "minOSVersion": "17.0",
+                    "size": 322819,
+                    "version": "1.1"
+                },
+                {
+                    "buildVersion": "1",
+                    "date": "2026-12-30T14:34:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
+                    "localizedDescription": "First release: subnet sweep with live-host detection, Bonjour and SSDP discovery, device type guessing, per-host port scan.",
+                    "minOSVersion": "17.0",
+                    "size": 316569,
+                    "version": "1.0"
+                }
+            ]
         },
         {
-          "version": "1.27",
-          "buildVersion": "28",
-          "releaseDate": "2027-01-01T19:56:00+10:00",
-          "size": 2061989,
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
-          "localizedDescription": "The shell is invisible now. In auto-run, commands run behind the scenes and you just get the answer: no command cards, no output blocks cluttering the chat. The model summarises results in its own words. Manual approval mode still shows the cards if you ever turn it on. 170 behaviour transcripts pass."
-        },
-        {
-          "version": "1.26",
-          "buildVersion": "27",
-          "releaseDate": "2027-01-01T19:40:00+10:00",
-          "size": 2058926,
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
-          "localizedDescription": "The 8-command limit is gone. Shell commands in one message now run until the model stops asking, something errors, or you tap Stop. 167 behaviour transcripts pass."
-        },
-        {
-          "version": "1.25",
-          "buildVersion": "26",
-          "releaseDate": "2027-01-01T19:25:00+10:00",
-          "size": 2060380,
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
-          "localizedDescription": "The whole native migration in one release. Research and the shell now use native tool calling too. Shell commands run straight away instead of waiting for a Run tap (there's an opt-in Approve commands manually switch in Settings if you want the cards back), and every command still shows exactly what ran and what came back. Stopping during research now stops everything, no answer request goes out after Stop. 168 behaviour transcripts pass."
-        },
-        {
-          "version": "1.24",
-          "buildVersion": "25",
-          "date": "2027-01-01T18:46:00+10:00",
-          "size": 1923729,
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
-          "localizedDescription": "Two things: (1) Reply to a message: long-press any message and tap Reply; the quote rides with your message and the model sees what you're replying to, including when it decides to search. (2) Native tool calling for web search, behind a new Settings switch (off by default): the model calls search directly instead of the text protocol, with automatic fallback if the gateway misbehaves. Research and the sandbox are unchanged. 103 automated behaviour tests green."
-        },
-        {
-          "version": "1.23",
-          "buildVersion": "24",
-          "date": "2027-01-01T06:46:09+00:00",
-          "size": 1923729,
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
-          "localizedDescription": "Two things: (1) Reply to a message: long-press any message and tap Reply; the quote rides with your message and the model sees what you're replying to, including when it decides to search. (2) Native tool calling for web search, behind a new Settings switch (off by default): the model calls search directly instead of the text protocol, with automatic fallback if the gateway misbehaves. Research and the sandbox are unchanged. 103 automated behaviour tests green."
-        },
-        {
-          "version": "1.22",
-          "buildVersion": "23",
-          "date": "2027-01-01T05:57:20+00:00",
-          "size": 1869828,
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
-          "localizedDescription": "Under-the-hood release: the reply engine was rebuilt into separate parts so native tool calling can plug in next. No visible changes: chats, tools, research and the sandbox should behave exactly as in 1.21. Backed by 57 automated behaviour tests run against both the old and new engine."
-        },
-        {
-          "version": "1.21",
-          "buildVersion": "22",
-          "date": "2027-01-01T05:08:02Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Sidebar closes with a swipe from anywhere, empty chats are never saved or listed anymore, and photos are capped at 2048px so saves are faster.",
-          "minOSVersion": "17.0",
-          "size": 1860983
-        },
-        {
-          "version": "1.20",
-          "buildVersion": "21",
-          "date": "2027-01-01T04:36:49Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Context and cost meter, spending warning, fork from any message, a 48k send window with a visible cut-off marker, tap-to-compact with undo, and replies that survive the app closing mid-stream.",
-          "minOSVersion": "17.0",
-          "size": 1850559
-        },
-        {
-          "version": "1.19",
-          "buildVersion": "20",
-          "date": "2027-01-01T04:05:10Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Stabilisation: older versions can no longer overwrite chats written by newer ones, exports are encrypted by default, the calculator code locks out after 5 wrong tries, Settings shows signing expiry and a diagnostics log, and sending a message anchors the scroll.",
-          "minOSVersion": "17.0",
-          "size": 1745691
-        },
-        {
-          "version": "1.18",
-          "buildVersion": "19",
-          "date": "2026-12-31T23:56:17Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Optional encryption for saved chats with a recovery code, Face ID after the calculator code, and a Research search mode that asks before opening pages.",
-          "minOSVersion": "17.0",
-          "size": 1628181
-        },
-        {
-          "version": "1.17",
-          "buildVersion": "18",
-          "date": "2026-12-31T23:51:36Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Long-press any message for a menu: copy the whole message, select part of it, edit your own, or read a reply aloud and regenerate it.",
-          "minOSVersion": "17.0",
-          "size": 1467456
-        },
-        {
-          "version": "1.16",
-          "buildVersion": "17",
-          "date": "2026-12-31T23:24:29Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Edit and resend messages, drafts that survive locking, tables and nested lists, sandbox file transfers, voice typing and read-aloud, in-chat search and pinned chats.",
-          "minOSVersion": "17.0",
-          "size": 1450367
-        },
-        {
-          "version": "1.15",
-          "buildVersion": "16",
-          "date": "2026-12-31T23:13:47Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Swipe right on a chat to open the sidebar.",
-          "minOSVersion": "17.0",
-          "size": 1235391
-        },
-        {
-          "version": "1.14",
-          "buildVersion": "15",
-          "date": "2026-12-31T22:30:13Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Improvements and fixes.",
-          "minOSVersion": "17.0",
-          "size": 1218834
-        },
-        {
-          "version": "1.13",
-          "buildVersion": "14",
-          "date": "2026-12-31T21:32:02Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Improvements and fixes.",
-          "minOSVersion": "17.0",
-          "size": 1131517
-        },
-        {
-          "buildVersion": "13",
-          "date": "2026-12-31T07:40:59Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Improvements and fixes.",
-          "minOSVersion": "17.0",
-          "size": 1083328,
-          "version": "1.12"
-        },
-        {
-          "buildVersion": "12",
-          "date": "2026-12-31T05:28:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Improvements and fixes.",
-          "minOSVersion": "17.0",
-          "size": 972118,
-          "version": "1.11"
-        },
-        {
-          "buildVersion": "11",
-          "date": "2026-12-31T04:33:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Improvements and fixes.",
-          "minOSVersion": "17.0",
-          "size": 971371,
-          "version": "1.10"
-        },
-        {
-          "buildVersion": "10",
-          "date": "2026-12-31T04:24:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Improvements and fixes.",
-          "minOSVersion": "17.0",
-          "size": 915807,
-          "version": "1.9"
-        },
-        {
-          "buildVersion": "9",
-          "date": "2026-12-31T04:07:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Improvements and fixes.",
-          "minOSVersion": "17.0",
-          "size": 857321,
-          "version": "1.8"
-        },
-        {
-          "buildVersion": "8",
-          "date": "2026-12-31T03:38:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Chats now get proper summary titles instead of the first message chopped off, and the whole app got a polish pass: grouped sidebar with previews, slim top bar with tap-to-switch model, floating composer, tidier empty state.",
-          "minOSVersion": "17.0",
-          "size": 4054576,
-          "version": "1.7"
-        },
-        {
-          "buildVersion": "7",
-          "date": "2026-12-31T01:38:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "New app icon: a feral cat in a torn speech bubble. The old icon was code-drawn and it showed.",
-          "minOSVersion": "17.0",
-          "size": 4004319,
-          "version": "1.6"
-        },
-        {
-          "buildVersion": "6",
-          "date": "2026-12-30T05:52:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "Auto web search: the model decides per message whether to look something up (Off/Auto/Always in Settings or the globe chip). Plus a real Searching the web status.",
-          "minOSVersion": "17.0",
-          "size": 414396,
-          "version": "1.5"
-        },
-        {
-          "buildVersion": "5",
-          "date": "2026-12-30T05:34:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
-          "localizedDescription": "The full-screen Chats page is gone. Chats now live in a proper slide-over sidebar: hamburger button top-left, New Chat and search up top, clean rows with sane timestamps, Settings pinned at the bottom. Swipe rows to rename or delete.",
-          "minOSVersion": "17.0",
-          "size": 406416,
-          "version": "1.4"
+            "buildVersion": "3",
+            "bundleIdentifier": "ai.muse.wscassets",
+            "developerName": "Delph",
+            "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+            "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/wsc-icon.png",
+            "localizedDescription": "WSC Assets on your home screen. A native shell around assets.it-wsc.com: full screen, no browser chrome, stays signed into your Microsoft account, and the built-in QR scanner gets proper camera access. Same live system and data as the website.",
+            "name": "WSC Assets",
+            "size": 720546,
+            "subtitle": "Council asset register, as an app",
+            "version": "1.2",
+            "versionDate": "2026-12-31T01:36:00Z",
+            "versionDescription": "New app icon. The old one looked like it was drawn in MS Paint because it basically was.",
+            "versions": [
+                {
+                    "buildVersion": "3",
+                    "date": "2026-12-31T01:36:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+                    "localizedDescription": "New app icon. The old one looked like it was drawn in MS Paint because it basically was.",
+                    "minOSVersion": "17.0",
+                    "size": 720546,
+                    "version": "1.2"
+                },
+                {
+                    "buildVersion": "2",
+                    "date": "2026-12-30T23:55:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+                    "localizedDescription": "Scanner fix: the camera now stays inside the scan window instead of blowing up into the iOS full-screen video player.",
+                    "minOSVersion": "17.0",
+                    "size": 145093,
+                    "version": "1.1"
+                },
+                {
+                    "buildVersion": "1",
+                    "date": "2026-12-30T23:45:00Z",
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+                    "localizedDescription": "First release: full-screen app shell around WSC Assets, persistent Microsoft sign-in, camera access for QR scanning, pull to refresh.",
+                    "minOSVersion": "17.0",
+                    "size": 144981,
+                    "version": "1.0"
+                }
+            ]
         }
-      ],
-      "date": "2027-01-01T06:46:09+00:00"
-    },
-    {
-      "buildVersion": "2",
-      "bundleIdentifier": "ai.muse.netsweep",
-      "developerName": "Delph",
-      "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
-      "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/netsweep-icon.png",
-      "localizedDescription": "Free local network scanner. Finds every device on your Wi-Fi, shows IP addresses, advertised names, likely device types and open ports, with a deeper port scan per device. No accounts, no ads, no paywall. Note: iOS does not let any app see MAC addresses.",
-      "name": "NetSweep",
-      "size": 322819,
-      "subtitle": "LAN scanner, no paywall",
-      "version": "1.1",
-      "versionDate": "2026-12-30T22:22:00Z",
-      "versionDescription": "Discovery fix: the sweep now probes all ports up front instead of four, waits longer, and runs a second slow pass hunting sleepy devices (screen-off phones, standby TVs). Your own phone and the gateway are labelled correctly from the start of the scan.",
-      "versions": [
-        {
-          "buildVersion": "2",
-          "date": "2026-12-30T22:22:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
-          "localizedDescription": "Discovery fix: the sweep now probes all ports up front instead of four, waits longer, and runs a second slow pass hunting sleepy devices (screen-off phones, standby TVs). Your own phone and the gateway are labelled correctly from the start of the scan.",
-          "minOSVersion": "17.0",
-          "size": 322819,
-          "version": "1.1"
-        },
-        {
-          "buildVersion": "1",
-          "date": "2026-12-30T14:34:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/NetSweep.ipa",
-          "localizedDescription": "First release: subnet sweep with live-host detection, Bonjour and SSDP discovery, device type guessing, per-host port scan.",
-          "minOSVersion": "17.0",
-          "size": 316569,
-          "version": "1.0"
-        }
-      ]
-    },
-    {
-      "buildVersion": "3",
-      "bundleIdentifier": "ai.muse.wscassets",
-      "developerName": "Delph",
-      "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
-      "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/wsc-icon.png",
-      "localizedDescription": "WSC Assets on your home screen. A native shell around assets.it-wsc.com: full screen, no browser chrome, stays signed into your Microsoft account, and the built-in QR scanner gets proper camera access. Same live system and data as the website.",
-      "name": "WSC Assets",
-      "size": 720546,
-      "subtitle": "Council asset register, as an app",
-      "version": "1.2",
-      "versionDate": "2026-12-31T01:36:00Z",
-      "versionDescription": "New app icon. The old one looked like it was drawn in MS Paint because it basically was.",
-      "versions": [
-        {
-          "buildVersion": "3",
-          "date": "2026-12-31T01:36:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
-          "localizedDescription": "New app icon. The old one looked like it was drawn in MS Paint because it basically was.",
-          "minOSVersion": "17.0",
-          "size": 720546,
-          "version": "1.2"
-        },
-        {
-          "buildVersion": "2",
-          "date": "2026-12-30T23:55:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
-          "localizedDescription": "Scanner fix: the camera now stays inside the scan window instead of blowing up into the iOS full-screen video player.",
-          "minOSVersion": "17.0",
-          "size": 145093,
-          "version": "1.1"
-        },
-        {
-          "buildVersion": "1",
-          "date": "2026-12-30T23:45:00Z",
-          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
-          "localizedDescription": "First release: full-screen app shell around WSC Assets, persistent Microsoft sign-in, camera access for QR scanning, pull to refresh.",
-          "minOSVersion": "17.0",
-          "size": 144981,
-          "version": "1.0"
-        }
-      ]
-    }
-  ],
-  "description": "Unsigned IPAs built by Delph via Codemagic. Add this source in Feather, then install and update apps from here.",
-  "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon.png",
-  "identifier": "ai.muse.feralchat.source",
-  "name": "Delph's App Source",
-  "news": [],
-  "subtitle": "Feral Chat builds, straight from Delph"
+    ],
+    "description": "Unsigned IPAs built by Delph via Codemagic. Add this source in Feather, then install and update apps from here.",
+    "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon.png",
+    "identifier": "ai.muse.feralchat.source",
+    "name": "Delph's App Source",
+    "news": [],
+    "subtitle": "Feral Chat builds, straight from Delph"
 }
