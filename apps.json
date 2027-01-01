@@ -8,12 +8,20 @@
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-calc-18.png",
       "localizedDescription": "Context and cost meter, spending warning, fork from any message, a 48k send window with a visible cut-off marker, tap-to-compact with undo, and replies that survive the app closing mid-stream.",
       "name": "Calculator",
-      "size": 2058926,
+      "size": 2061989,
       "subtitle": "A simple calculator",
-      "version": "1.26",
-      "versionDate": "2027-01-01T19:40:00+10:00",
-      "versionDescription": "The 8-command limit is gone. Shell commands in one message now run until the model stops asking, something errors, or you tap Stop. 167 behaviour transcripts pass.",
+      "version": "1.27",
+      "versionDate": "2027-01-01T19:56:00+10:00",
+      "versionDescription": "The shell is invisible now. In auto-run, commands run behind the scenes and you just get the answer: no command cards, no output blocks cluttering the chat. The model summarises results in its own words. Manual approval mode still shows the cards if you ever turn it on. 170 behaviour transcripts pass.",
       "versions": [
+        {
+          "version": "1.27",
+          "buildVersion": "28",
+          "releaseDate": "2027-01-01T19:56:00+10:00",
+          "size": 2061989,
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
+          "localizedDescription": "The shell is invisible now. In auto-run, commands run behind the scenes and you just get the answer: no command cards, no output blocks cluttering the chat. The model summarises results in its own words. Manual approval mode still shows the cards if you ever turn it on. 170 behaviour transcripts pass."
+        },
         {
           "version": "1.26",
           "buildVersion": "27",
