@@ -23,6 +23,15 @@
           "localizedDescription": "Under-the-hood release: the reply engine was rebuilt into separate parts so native tool calling can plug in next. No visible changes: chats, tools, research and the sandbox should behave exactly as in 1.21. Backed by 57 automated behaviour tests run against both the old and new engine."
         },
         {
+          "version": "1.21",
+          "buildVersion": "22",
+          "date": "2027-01-01T05:08:02Z",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "Sidebar closes with a swipe from anywhere, empty chats are never saved or listed anymore, and photos are capped at 2048px so saves are faster.",
+          "minOSVersion": "17.0",
+          "size": 1860983
+        },
+        {
           "version": "1.20",
           "buildVersion": "21",
           "date": "2027-01-01T04:36:49Z",
