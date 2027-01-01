@@ -8,12 +8,20 @@
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-calc-18.png",
       "localizedDescription": "Context and cost meter, spending warning, fork from any message, a 48k send window with a visible cut-off marker, tap-to-compact with undo, and replies that survive the app closing mid-stream.",
       "name": "Calculator",
-      "size": 2060380,
+      "size": 2058926,
       "subtitle": "A simple calculator",
-      "version": "1.25",
-      "versionDate": "2027-01-01T19:25:00+10:00",
-      "versionDescription": "The whole native migration in one release. Research and the shell now use native tool calling too. Shell commands run straight away instead of waiting for a Run tap (there's an opt-in Approve commands manually switch in Settings if you want the cards back), and every command still shows exactly what ran and what came back. Stopping during research now stops everything, no answer request goes out after Stop. 168 behaviour transcripts pass.",
+      "version": "1.26",
+      "versionDate": "2027-01-01T19:40:00+10:00",
+      "versionDescription": "The 8-command limit is gone. Shell commands in one message now run until the model stops asking, something errors, or you tap Stop. 167 behaviour transcripts pass.",
       "versions": [
+        {
+          "version": "1.26",
+          "buildVersion": "27",
+          "releaseDate": "2027-01-01T19:40:00+10:00",
+          "size": 2058926,
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
+          "localizedDescription": "The 8-command limit is gone. Shell commands in one message now run until the model stops asking, something errors, or you tap Stop. 167 behaviour transcripts pass."
+        },
         {
           "version": "1.25",
           "buildVersion": "26",
