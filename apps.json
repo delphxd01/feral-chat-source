@@ -1,19 +1,28 @@
 {
   "apps": [
     {
-      "buildVersion": "20",
+      "buildVersion": "21",
       "bundleIdentifier": "ai.muse.feralchat",
       "developerName": "Delph",
       "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-calc-18.png",
-      "localizedDescription": "Stabilisation: older versions can no longer overwrite chats written by newer ones, exports are encrypted by default, the calculator code locks out after 5 wrong tries, Settings shows signing expiry and a diagnostics log, and sending a message anchors the scroll.",
+      "localizedDescription": "Context and cost meter, spending warning, fork from any message, a 48k send window with a visible cut-off marker, tap-to-compact with undo, and replies that survive the app closing mid-stream.",
       "name": "Calculator",
-      "size": 1745691,
+      "size": 1850559,
       "subtitle": "A simple calculator",
-      "version": "1.19",
-      "versionDate": "2027-01-01T04:05:10Z",
-      "versionDescription": "Stabilisation: older versions can no longer overwrite chats written by newer ones, exports are encrypted by default, the calculator code locks out after 5 wrong tries, Settings shows signing expiry and a diagnostics log, and sending a message anchors the scroll.",
+      "version": "1.20",
+      "versionDate": "2027-01-01T04:36:49Z",
+      "versionDescription": "Context and cost meter, spending warning, fork from any message, a 48k send window with a visible cut-off marker, tap-to-compact with undo, and replies that survive the app closing mid-stream.",
       "versions": [
+        {
+          "version": "1.20",
+          "buildVersion": "21",
+          "date": "2027-01-01T04:36:49Z",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "Context and cost meter, spending warning, fork from any message, a 48k send window with a visible cut-off marker, tap-to-compact with undo, and replies that survive the app closing mid-stream.",
+          "minOSVersion": "17.0",
+          "size": 1850559
+        },
         {
           "version": "1.19",
           "buildVersion": "20",
