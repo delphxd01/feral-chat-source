@@ -10,10 +10,18 @@
       "name": "Calculator",
       "size": 1923729,
       "subtitle": "A simple calculator",
-      "version": "1.23",
+      "version": "1.24",
       "versionDate": "2027-01-01T04:36:49Z",
       "versionDescription": "Context and cost meter, spending warning, fork from any message, a 48k send window with a visible cut-off marker, tap-to-compact with undo, and replies that survive the app closing mid-stream.",
       "versions": [
+        {
+          "version": "1.24",
+          "buildVersion": "25",
+          "date": "2027-01-01T18:46:00+10:00",
+          "size": 1923729,
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/Calculator.ipa",
+          "localizedDescription": "Two things: (1) Reply to a message: long-press any message and tap Reply; the quote rides with your message and the model sees what you're replying to, including when it decides to search. (2) Native tool calling for web search, behind a new Settings switch (off by default): the model calls search directly instead of the text protocol, with automatic fallback if the gateway misbehaves. Research and the sandbox are unchanged. 103 automated behaviour tests green."
+        },
         {
           "version": "1.23",
           "buildVersion": "24",
