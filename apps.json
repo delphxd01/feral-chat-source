@@ -1,19 +1,28 @@
 {
   "apps": [
     {
-      "buildVersion": "19",
+      "buildVersion": "20",
       "bundleIdentifier": "ai.muse.feralchat",
       "developerName": "Delph",
       "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
       "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-calc-18.png",
-      "localizedDescription": "A simple calculator.",
+      "localizedDescription": "Stabilisation: older versions can no longer overwrite chats written by newer ones, exports are encrypted by default, the calculator code locks out after 5 wrong tries, Settings shows signing expiry and a diagnostics log, and sending a message anchors the scroll.",
       "name": "Calculator",
-      "size": 1628181,
+      "size": 1745691,
       "subtitle": "A simple calculator",
-      "version": "1.18",
-      "versionDate": "2026-12-31T23:56:17Z",
-      "versionDescription": "Optional encryption for saved chats with a recovery code, Face ID after the calculator code, and a Research search mode that asks before opening pages.",
+      "version": "1.19",
+      "versionDate": "2027-01-01T04:05:10Z",
+      "versionDescription": "Stabilisation: older versions can no longer overwrite chats written by newer ones, exports are encrypted by default, the calculator code locks out after 5 wrong tries, Settings shows signing expiry and a diagnostics log, and sending a message anchors the scroll.",
       "versions": [
+        {
+          "version": "1.19",
+          "buildVersion": "20",
+          "date": "2027-01-01T04:05:10Z",
+          "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/FeralChat.ipa",
+          "localizedDescription": "Stabilisation: older versions can no longer overwrite chats written by newer ones, exports are encrypted by default, the calculator code locks out after 5 wrong tries, Settings shows signing expiry and a diagnostics log, and sending a message anchors the scroll.",
+          "minOSVersion": "17.0",
+          "size": 1745691
+        },
         {
           "version": "1.18",
           "buildVersion": "19",
