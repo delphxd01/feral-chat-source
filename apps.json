@@ -286,19 +286,27 @@
             ]
         },
         {
-            "buildVersion": "3",
+            "buildVersion": "4",
             "bundleIdentifier": "ai.muse.wscassets",
             "developerName": "Delph",
             "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
             "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/wsc-icon.png",
-            "localizedDescription": "WSC Assets on your home screen. A native shell around assets.it-wsc.com: full screen, no browser chrome, stays signed into your Microsoft account, and the built-in QR scanner gets proper camera access. Same live system and data as the website.",
+            "localizedDescription": "Native auth spike. First step toward a proper SwiftUI client: this build proves native Microsoft sign-in against the AMS API. The spike screen signs in with MSAL, calls the API with the token, and still has an Open web app button into the full web version. Requires the iOS platform entry on the Entra app registration before sign-in can succeed.",
             "name": "WSC Assets",
-            "size": 720546,
+            "size": 2246901,
             "subtitle": "Council asset register, as an app",
-            "version": "1.2",
-            "versionDate": "2026-12-31T01:36:00Z",
-            "versionDescription": "New app icon. The old one looked like it was drawn in MS Paint because it basically was.",
+            "version": "1.3",
+            "versionDate": "2027-01-02T09:39:00+10:00",
+            "versionDescription": "Native auth spike. First step toward a proper SwiftUI client: this build proves native Microsoft sign-in against the AMS API. The spike screen signs in with MSAL, calls the API with the token, and still has an Open web app button into the full web version. Requires the iOS platform entry on the Entra app registration before sign-in can succeed.",
             "versions": [
+                {
+                    "version": "1.3",
+                    "buildVersion": "4",
+                    "releaseDate": "2027-01-02T09:39:00+10:00",
+                    "size": 2246901,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+                    "localizedDescription": "Native auth spike. First step toward a proper SwiftUI client: this build proves native Microsoft sign-in against the AMS API. The spike screen signs in with MSAL, calls the API with the token, and still has an Open web app button into the full web version. Requires the iOS platform entry on the Entra app registration before sign-in can succeed."
+                },
                 {
                     "buildVersion": "3",
                     "date": "2026-12-31T01:36:00Z",
