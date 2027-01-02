@@ -286,19 +286,27 @@
             ]
         },
         {
-            "buildVersion": "6",
+            "buildVersion": "7",
             "bundleIdentifier": "ai.muse.wscassets",
             "developerName": "Delph",
             "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
             "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/wsc-icon.png",
-            "localizedDescription": "The real app arrives: native read-only client on the proven sign-in. Dashboard (totals, status counts, top categories, recent activity), Assets with server search, status filters and infinite scroll, full asset detail with photo, and an Account tab with sign out and the web app fallback. No editing yet, writes are the next release.",
+            "localizedDescription": "Native client for WSC Assets, Matt's asset system at Walgett Shire Council. Version 1.6 polishes two screens: asset metadata (including the Intune block) now renders as clean titled rows instead of one comma-separated paragraph, and the dashboard By status card gets a stacked proportion bar with counts and percentages. Dashboard, searchable asset list with status filters, full asset detail with photos, Entra sign-in. The web app stays one tap away under Account.",
             "name": "WSC Assets",
-            "size": 2419447,
+            "size": 2432818,
             "subtitle": "Council asset register, as an app",
-            "version": "1.5",
-            "versionDate": "2027-01-02T10:20:00+10:00",
-            "versionDescription": "The real app arrives: native read-only client on the proven sign-in. Dashboard (totals, status counts, top categories, recent activity), Assets with server search, status filters and infinite scroll, full asset detail with photo, and an Account tab with sign out and the web app fallback. No editing yet, writes are the next release.",
+            "version": "1.6",
+            "versionDate": "2027-01-02T11:05:00+10:00",
+            "versionDescription": "Native client for WSC Assets, Matt's asset system at Walgett Shire Council. Version 1.6 polishes two screens: asset metadata (including the Intune block) now renders as clean titled rows instead of one comma-separated paragraph, and the dashboard By status card gets a stacked proportion bar with counts and percentages. Dashboard, searchable asset list with status filters, full asset detail with photos, Entra sign-in. The web app stays one tap away under Account.",
             "versions": [
+                {
+                    "version": "1.6",
+                    "buildVersion": "7",
+                    "releaseDate": "2027-01-02T11:05:00+10:00",
+                    "size": 2432818,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+                    "localizedDescription": "Native client for WSC Assets, Matt's asset system at Walgett Shire Council. Version 1.6 polishes two screens: asset metadata (including the Intune block) now renders as clean titled rows instead of one comma-separated paragraph, and the dashboard By status card gets a stacked proportion bar with counts and percentages. Dashboard, searchable asset list with status filters, full asset detail with photos, Entra sign-in. The web app stays one tap away under Account."
+                },
                 {
                     "version": "1.5",
                     "buildVersion": "6",
