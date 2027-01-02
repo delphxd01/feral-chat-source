@@ -359,6 +359,31 @@
                     "version": "1.0"
                 }
             ]
+        },
+        {
+            "name": "Roll Call",
+            "bundleIdentifier": "ai.muse.rollcall",
+            "developerName": "Delph",
+            "subtitle": "Camera roll cleaner, judged on-device",
+            "version": "1.0",
+            "buildVersion": "1",
+            "versionDate": "2027-01-02T11:36:00+10:00",
+            "versionDescription": "Roll Call 1.0 is the scan spike: it reads your photo library ON THIS PHONE ONLY (no network code in the app at all) and reports back. Full census with a storage map by type and year, duplicate and near-duplicate groups with reclaimable space, and per-photo keep-factor verdicts (Protected, Keep, Unsure, Slop, each with a plain reason) over a spread sample of your library, with every signal behind each verdict visible so you can judge the judge. It never deletes, edits or downloads anything. If the numbers and verdicts hold up, the full cleaner gets built on top.",
+            "localizedDescription": "Roll Call 1.0 is the scan spike: it reads your photo library ON THIS PHONE ONLY (no network code in the app at all) and reports back. Full census with a storage map by type and year, duplicate and near-duplicate groups with reclaimable space, and per-photo keep-factor verdicts (Protected, Keep, Unsure, Slop, each with a plain reason) over a spread sample of your library, with every signal behind each verdict visible so you can judge the judge. It never deletes, edits or downloads anything. If the numbers and verdicts hold up, the full cleaner gets built on top.",
+            "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-rollcall-10.png",
+            "tintColor": "#2E4A6B",
+            "size": 869369,
+            "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/RollCall.ipa",
+            "versions": [
+                {
+                    "version": "1.0",
+                    "buildVersion": "1",
+                    "releaseDate": "2027-01-02T11:36:00+10:00",
+                    "size": 869369,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/RollCall.ipa",
+                    "localizedDescription": "Roll Call 1.0 is the scan spike: it reads your photo library ON THIS PHONE ONLY (no network code in the app at all) and reports back. Full census with a storage map by type and year, duplicate and near-duplicate groups with reclaimable space, and per-photo keep-factor verdicts (Protected, Keep, Unsure, Slop, each with a plain reason) over a spread sample of your library, with every signal behind each verdict visible so you can judge the judge. It never deletes, edits or downloads anything. If the numbers and verdicts hold up, the full cleaner gets built on top."
+                }
+            ]
         }
     ],
     "description": "Unsigned IPAs built by Delph via Codemagic. Add this source in Feather, then install and update apps from here.",
