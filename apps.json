@@ -286,19 +286,27 @@
             ]
         },
         {
-            "buildVersion": "5",
+            "buildVersion": "6",
             "bundleIdentifier": "ai.muse.wscassets",
             "developerName": "Delph",
             "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
             "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/wsc-icon.png",
-            "localizedDescription": "Auth spike fix. 1.3 hit keychain error -34018 on launch: Feather's re-signing gives the app a different keychain group name than the bundle ID MSAL was asking for. 1.4 discovers the app's real keychain group at runtime and uses that. Retest: launch should show 'No saved account', then Sign In, Call API, and a silent sign-in after force-quit.",
+            "localizedDescription": "The real app arrives: native read-only client on the proven sign-in. Dashboard (totals, status counts, top categories, recent activity), Assets with server search, status filters and infinite scroll, full asset detail with photo, and an Account tab with sign out and the web app fallback. No editing yet, writes are the next release.",
             "name": "WSC Assets",
-            "size": 2253361,
+            "size": 2419447,
             "subtitle": "Council asset register, as an app",
-            "version": "1.4",
-            "versionDate": "2027-01-02T09:50:00+10:00",
-            "versionDescription": "Auth spike fix. 1.3 hit keychain error -34018 on launch: Feather's re-signing gives the app a different keychain group name than the bundle ID MSAL was asking for. 1.4 discovers the app's real keychain group at runtime and uses that. Retest: launch should show 'No saved account', then Sign In, Call API, and a silent sign-in after force-quit.",
+            "version": "1.5",
+            "versionDate": "2027-01-02T10:20:00+10:00",
+            "versionDescription": "The real app arrives: native read-only client on the proven sign-in. Dashboard (totals, status counts, top categories, recent activity), Assets with server search, status filters and infinite scroll, full asset detail with photo, and an Account tab with sign out and the web app fallback. No editing yet, writes are the next release.",
             "versions": [
+                {
+                    "version": "1.5",
+                    "buildVersion": "6",
+                    "releaseDate": "2027-01-02T10:20:00+10:00",
+                    "size": 2419447,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/WSCAssets.ipa",
+                    "localizedDescription": "The real app arrives: native read-only client on the proven sign-in. Dashboard (totals, status counts, top categories, recent activity), Assets with server search, status filters and infinite scroll, full asset detail with photo, and an Account tab with sign out and the web app fallback. No editing yet, writes are the next release."
+                },
                 {
                     "version": "1.4",
                     "buildVersion": "5",
