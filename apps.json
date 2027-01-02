@@ -351,6 +351,31 @@
                     "version": "1.0"
                 }
             ]
+        },
+        {
+            "name": "Shed Index",
+            "bundleIdentifier": "ai.muse.shedindex",
+            "developerName": "Delph",
+            "subtitle": "Everything in the shed, findable",
+            "version": "1.0",
+            "buildVersion": "1",
+            "versionDate": "2027-01-02T10:35:00+10:00",
+            "versionDescription": "Your shed, indexed. Snap a photo, say a voice note, done: no forms, no required fields. Search finds your gear by name, voice transcript or the text in its photo. QR labels for bins and shelves: scan one to see what's inside and set it as the capture spot. VZ Ute and Bike records track parts, costs and reminders, and the Lent Out list remembers who has your tools. Everything lives on your phone, no account, no cloud, and you can export the whole catalogue any time.",
+            "localizedDescription": "Your shed, indexed. Snap a photo, say a voice note, done: no forms, no required fields. Search finds your gear by name, voice transcript or the text in its photo. QR labels for bins and shelves: scan one to see what's inside and set it as the capture spot. VZ Ute and Bike records track parts, costs and reminders, and the Lent Out list remembers who has your tools. Everything lives on your phone, no account, no cloud, and you can export the whole catalogue any time.",
+            "iconURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/icon-shedindex-10.png",
+            "tintColor": "#1E7A46",
+            "size": 962275,
+            "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/ShedIndex.ipa",
+            "versions": [
+                {
+                    "version": "1.0",
+                    "buildVersion": "1",
+                    "releaseDate": "2027-01-02T10:35:00+10:00",
+                    "size": 962275,
+                    "downloadURL": "https://raw.githubusercontent.com/delphxd01/feral-chat-source/main/ShedIndex.ipa",
+                    "localizedDescription": "Your shed, indexed. Snap a photo, say a voice note, done: no forms, no required fields. Search finds your gear by name, voice transcript or the text in its photo. QR labels for bins and shelves: scan one to see what's inside and set it as the capture spot. VZ Ute and Bike records track parts, costs and reminders, and the Lent Out list remembers who has your tools. Everything lives on your phone, no account, no cloud, and you can export the whole catalogue any time."
+                }
+            ]
         }
     ],
     "description": "Unsigned IPAs built by Delph via Codemagic. Add this source in Feather, then install and update apps from here.",
